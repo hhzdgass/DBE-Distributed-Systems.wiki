@@ -1,5 +1,7 @@
 # Group 15 Wiki
 
+[Home](Home)
+
 ## Documents
 
 [functions-for-server-and-client](functions-for-server-and-client) 
