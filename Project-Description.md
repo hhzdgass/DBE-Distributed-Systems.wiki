@@ -1,0 +1,11 @@
+# Introduction
+Our distributed systems application will be an online shop. It will consist of multiple clients and servers. The servers will elect a lead server, which will act as the primary communicator between the clients and the online shop.
+The lead server will serve a simple shop page to the clients, on which the clients can then order a certain amount of products. The lead server will keep an inventory list and update the list acordingly to the orders of the clients.
+The lead server will push the updated inventory list to the other servers so they can also keep track of the updated inventory.
+If the lead server fails, another server will be elected as lead server and take over as the new lead server. This will be triggered by the missing heartbeat of the original lead server on a failure.
+
+
+# Requirements analysis
+
+
+# Architecture design
