@@ -10,4 +10,6 @@ If the lead server fails, another server will be elected as lead server and take
 
 # Architecture design
 
-The client side will be simple in design.
+The client side will be simple in design. The functions of the client will consist of announcing it's presence to the server, so a connection can be established between the client and the server. Otherwise the client will only receive information from the lead server.
+
+The servers will handle most of the functions. There will be a lead server and one or more servers that replicate the status of the lead server.
