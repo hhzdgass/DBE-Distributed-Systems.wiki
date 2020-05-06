@@ -9,3 +9,5 @@ If the lead server fails, another server will be elected as lead server and take
 
 
 # Architecture design
+
+The client side will be simple in design.
