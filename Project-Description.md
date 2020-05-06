@@ -18,6 +18,6 @@ dynamic discovery
 
 The client side will be simple in design. The functions of the client will consist of announcing it's presence to the server, so a connection can be established between the client and the server. The client doesn't which server it will connect to, it will just announce it's general presence to the listener. Otherwise the client will only receive information from the lead server.  
 
-The servers will handle most of the functions. There will be a lead server and one or more servers that replicate the status of the lead server.
+The servers will handle most of the functions. There will be a lead server and one or more servers that replicate the status of the lead server.  
 .......
 
