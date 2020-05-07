@@ -13,6 +13,10 @@ multithreading
 broadcast  
 dynamic discovery  
 
+The lead server sends out a heartbeat in a set interval to let all other servers know that it is still there. Should this heartbeat disappear for some reason. The remaining servers will restart the the election process.
+
+Each server replicates the current inventory list of the lead server as a snapshot at a given interval.
+
 
 # Architecture design
 
