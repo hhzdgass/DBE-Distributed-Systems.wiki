@@ -17,6 +17,15 @@ The lead server sends out a heartbeat in a set interval to let all other servers
 
 Each server replicates the current inventory list of the lead server as a snapshot at a given interval.
 
+## Server Process
+
+1. Am I lead server?
+2. Check for other servers -> dynamic discovery
+3. Is another server the lead server? If not, start election process
+4. Lead server gets elected. Send/receive lead server heartbeat
+5. On received heartbeat, create a snapshot of the lead servers inventory list.
+6. If heartbeat of lead server disappears, go back to 2.
+
 
 # Architecture design
 
