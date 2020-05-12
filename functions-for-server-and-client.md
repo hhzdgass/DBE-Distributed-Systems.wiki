@@ -1,9 +1,11 @@
 
 1. Server:
-* Dynamic discovery of other servers
+* Dynamic discovery of Hosts
 * Snapshot
-* Elect leader 
+
+* Elect leader
 * Voting algorithm 
+
 * Send heartbeat to other servers
 * Receive heartbeat from other servers
 * Coordinate broadcasts of clients
@@ -15,6 +17,7 @@
 * confirmation of order
 * cancellation if item is not available -> fault handling
 * Update inventory list
+* fault tolerance
 * Coordinate inventory list with other servers -> timestamps of changes
 
 2. Client:
