@@ -1,3 +1,8 @@
+* Client-Server Modell. 
+* LCR => Leader Election
+* Multicast vs Unicast
+* Python Programing
+* Socket
 
 1. Server:
 * Dynamic discovery of Hosts
